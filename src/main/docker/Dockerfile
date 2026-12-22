@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-FROM openjdk:8-jdk-alpine
+FROM eclipse-temurin:17-jdk-alpine
 ADD target/verneauth-*.jar /opt/verneauth/verneauth.jar
 WORKDIR /opt/verneauth/
 
