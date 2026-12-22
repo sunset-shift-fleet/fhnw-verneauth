@@ -22,7 +22,7 @@ WORKDIR /tmp/
 RUN mvn package
 
 # Build actual container for application
-FROM openjdk:8-jdk-alpine
+FROM eclipse-temurin:17-jdk-alpine
 COPY --from=builder /tmp/target/verneauth-*.jar /opt/verneauth/verneauth.jar
 WORKDIR /opt/verneauth/
 
